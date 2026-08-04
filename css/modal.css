@@ -288,6 +288,7 @@ input {
   .modal {
     max-width: 408px;
     max-height: 584px;
+    padding: 24px;
   }
   .modal-close {
     margin-bottom: 24px;
