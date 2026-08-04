@@ -6,7 +6,7 @@
 }
 
 .zeta-item {
-  width: 288px;
+  width: 100%;
 }
 
 .zeta-title {
@@ -60,7 +60,7 @@
     gap: 24px;
   }
   .zeta-item {
-    max-width: 264px;
+    max-width: calc((100% - 24px) / 4);
   }
   .zeta-icon {
     display: flex;
@@ -70,5 +70,8 @@
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
+  }
+  .zeta-text {
+    font-weight: 400;
   }
 }

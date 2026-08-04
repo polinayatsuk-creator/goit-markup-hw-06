@@ -101,11 +101,13 @@
     flex-wrap: wrap;
     gap: 24px;
     row-gap: 64px;
+    justify-content: center;
   }
 }
 
 @media (min-width: 1158px) {
   .delta-list {
     flex-wrap: nowrap;
+    padding: 0;
   }
 }

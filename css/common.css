@@ -74,8 +74,8 @@ body {
 @media (min-width: 1158px) {
   .container {
     max-width: 1158px;
-    padding-left: 16px;
-    padding-right: 16px;
+    padding-left: 15px;
+    padding-right: 15px;
   }
   .section {
     padding-top: 120px;

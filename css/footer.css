@@ -40,6 +40,7 @@
   display: flex;
   flex-direction: column;
   gap: 72px;
+  align-items: center;
 }
 
 .meta-context {
@@ -127,7 +128,7 @@
 }
 
 .subscription-input {
-  max-width: 264px;
+  width: 100%;
   background-color: #2e2f42;
   padding: 8px 16px;
   border: 1px solid #ffffff;
@@ -185,9 +186,14 @@
     row-gap: 72px;
     padding-left: 108px;
     padding-right: 108px;
+    align-items: normal;
+  }
+  .subscription-input {
+    width: 264px;
   }
   .subscription {
     flex-direction: row;
+    gap: 24px;
   }
   .meta-text {
     text-align: left;
@@ -219,7 +225,7 @@
     margin-left: 120px;
   }
   .meta .container {
-    padding: 0;
+    padding: 0 15px;
   }
   .meta-subscription {
     margin-left: 83px;
