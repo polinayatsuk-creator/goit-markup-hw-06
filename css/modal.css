@@ -23,22 +23,24 @@ input {
     visibility 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+/* 
 .modal-overlay.is-open {
   visibility: visible;
   opacity: 1;
   pointer-events: auto;
 }
+*/
 
 .modal {
-  max-width: 408px;
-  max-height: 582px;
+  max-width: 288px;
+  max-height: 623px;
 }
 
 .modal-form {
   background-color: #fcfcfc;
   display: flex;
   flex-direction: column;
-  padding: 24px;
+  padding: 24px 16px;
   border-radius: 4px;
   box-shadow:
     0 1px 1px 0 rgba(0, 0, 0, 0.14),
@@ -59,7 +61,7 @@ input {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 24px;
+  margin-bottom: 8px;
   cursor: pointer;
 
   transition:
@@ -82,6 +84,7 @@ input {
   font-size: 16px;
   margin-bottom: 16px;
   align-self: center;
+  text-align: center;
 }
 
 .contacts {
@@ -279,4 +282,17 @@ input {
 .modal-submit:hover,
 .modal-submit:focus {
   background-color: #404bbf;
+}
+
+@media (min-width: 768px) {
+  .modal {
+    max-width: 408px;
+    max-height: 584px;
+  }
+  .modal-form {
+    padding: 24px;
+  }
+  .modal-close {
+    margin-bottom: 24px;
+  }
 }

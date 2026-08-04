@@ -16,6 +16,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./css/main.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Web Studio</title>
   </head>
   <body>
@@ -53,6 +54,11 @@
             </li>
           </ul>
         </address>
+        <button class="menu-button" type="button">
+          <svg class="menu-icon" width="16.8" height="14.4">
+            <use href="./images/icons.svg#illustration" />
+          </svg>
+        </button>
       </div>
     </header>
 
@@ -128,6 +134,7 @@
             <li class="delta-item">
               <img
                 src="./images/team-1.jpg"
+                srcset="./images/team-1.jpg 1x, ./images/team-1@2x.jpg 2x"
                 alt="Mark Guerrero Product Designer"
                 width="264"
               />
@@ -188,6 +195,7 @@
             <li class="delta-item">
               <img
                 src="./images/team-2.jpg"
+                srcset="./images/team-2.jpg 1x, ./images/team-2@2x.jpg 2x"
                 alt="Tom Ford Frontend Developer"
                 width="264"
               />
@@ -248,6 +256,7 @@
             <li class="delta-item">
               <img
                 src="./images/team-3.jpg"
+                srcset="./images/team-3.jpg 1x, ./images/team-3@2x.jpg 2x"
                 alt="Camila Garcia Marketing"
                 width="264"
               />
@@ -308,6 +317,7 @@
             <li class="delta-item">
               <img
                 src="./images/team-4.jpg"
+                srcset="./images/team-4.jpg 1x, ./images/team-4@2x.jpg 2x"
                 alt="Daniel Wilson UI Designer"
                 width="264"
               />
@@ -377,6 +387,10 @@
               <div class="overlay-item">
                 <img
                   src="./images/portfolio-1.jpg"
+                  srcset="
+                    ./images/portfolio-1.jpg    1x,
+                    ./images/portfolio-1@2x.jpg 2x
+                  "
                   alt="Banking App"
                   width="360"
                 />
@@ -397,6 +411,10 @@
               <div class="overlay-item">
                 <img
                   src="./images/portfolio-2.jpg"
+                  srcset="
+                    ./images/portfolio-2.jpg    1x,
+                    ./images/portfolio-2@2x.jpg 2x
+                  "
                   alt="Cashless Payment"
                   width="360"
                 />
@@ -417,6 +435,10 @@
               <div class="overlay-item">
                 <img
                   src="./images/portfolio-3.jpg"
+                  srcset="
+                    ./images/portfolio-3.jpg    1x,
+                    ./images/portfolio-3@2x.jpg 2x
+                  "
                   alt="Meditation App"
                   width="360"
                 />
@@ -437,6 +459,10 @@
               <div class="overlay-item">
                 <img
                   src="./images/portfolio-4.jpg"
+                  srcset="
+                    ./images/portfolio-4.jpg    1x,
+                    ./images/portfolio-4@2x.jpg 2x
+                  "
                   alt="Taxi Service"
                   width="360"
                 />
@@ -457,6 +483,10 @@
               <div class="overlay-item">
                 <img
                   src="./images/portfolio-5.jpg"
+                  srcset="
+                    ./images/portfolio-5.jpg    1x,
+                    ./images/portfolio-5@2x.jpg 2x
+                  "
                   alt="Screen Illustrations"
                   width="360"
                 />
@@ -477,6 +507,10 @@
               <div class="overlay-item">
                 <img
                   src="./images/portfolio-6.jpg"
+                  srcset="
+                    ./images/portfolio-6.jpg    1x,
+                    ./images/portfolio-6@2x.jpg 2x
+                  "
                   alt="Online Courses"
                   width="360"
                 />
@@ -568,6 +602,75 @@
         </div>
       </div>
     </footer>
+
+    <div class="mobile-modal is-open" id="mobile-menu">
+      <button class="mobile-close" type="button">
+        <svg class="close-icon" width="8" height="8">
+          <use href="./images/icons.svg#close" />
+        </svg>
+      </button>
+      <nav>
+        <ul class="mobile-nav_cont">
+          <li>
+            <a class="mobile-navigation" href="#team">Studio</a>
+          </li>
+          <li>
+            <a class="mobile-navigation" href="#portfolio">Portfolio</a>
+          </li>
+          <li>
+            <a class="mobile-navigation" href="#footer">Contacts</a>
+          </li>
+        </ul>
+      </nav>
+
+      <address class="mobile-address">
+        <ul class="mobile-address_cont">
+          <li>
+            <a class="mobile-contacts" href="mailto:info@devstudio.com"
+              >info@devstudio.com</a
+            >
+          </li>
+          <li>
+            <a class="mobile-contacts" href="tel:+110001111111"
+              >+11 (000) 111-11-11</a
+            >
+          </li>
+        </ul>
+      </address>
+      <ul class="mobile-social-links">
+        <li>
+          <a class="link" href="https://www.instagram.com/" target="_blank">
+            <svg width="16" height="16">
+              <use href="./images/icons.svg#instagram" />
+            </svg>
+          </a>
+        </li>
+
+        <li>
+          <a class="link" href="https://www.instagram.com/" target="_blank">
+            <svg width="16" height="16">
+              <use href="./images/icons.svg#twitter" />
+            </svg>
+          </a>
+        </li>
+
+        <li>
+          <a class="link" href="https://www.instagram.com/" target="_blank">
+            <svg width="16" height="16">
+              <use href="./images/icons.svg#facebook" />
+            </svg>
+          </a>
+        </li>
+
+        <li>
+          <a class="link" href="https://www.instagram.com/" target="_blank">
+            <svg width="16" height="16">
+              <use href="./images/icons.svg#linkedin" />
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
 
     <div class="modal-overlay is-open" id="modal">
       <div class="modal">

@@ -1,5 +1,10 @@
 .meta {
   background-color: #2e2f42;
+  display: flex;
+  padding-top: 96px;
+  padding-bottom: 96px;
+  justify-content: center;
+  align-items: center;
 }
 
 .meta-logo {
@@ -10,6 +15,7 @@
   line-height: 1.3;
   color: #f4f4fd;
   letter-spacing: 0.03em;
+  text-align: center;
 
   display: block;
 }
@@ -30,15 +36,10 @@
   padding-top: 16px;
 }
 
-.meta {
-  display: flex;
-  padding-top: 100px;
-  padding-bottom: 100px;
-}
-
 .meta .container {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
+  gap: 72px;
 }
 
 .meta-context {
@@ -52,7 +53,8 @@
 .meta-media {
   display: flex;
   flex-direction: column;
-  margin: 0 0 32px 120px;
+  margin: 0;
+  align-items: center;
 }
 
 .meta-media .meta-text {
@@ -101,15 +103,15 @@
 }
 
 .meta-subscription {
-  padding: 0;
-  margin-left: 83px;
-  margin-right: 0;
+  display: flex;
+  flex-direction: column;
 }
 
 .subscription {
   display: flex;
-  flex-direction: row;
-  gap: 24px;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
 }
 
 .subscription-title {
@@ -120,7 +122,7 @@
   letter-spacing: 0.02em;
   font-weight: 500;
 
-  align-self: flex-start;
+  text-align: center;
   margin-bottom: 16px;
 }
 
@@ -173,4 +175,50 @@
 .subscription-button:hover,
 .subscription-button:focus {
   background-color: #31d0aa;
+}
+
+@media (min-width: 768px) {
+  .meta .container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 24px;
+    row-gap: 72px;
+    padding-left: 108px;
+    padding-right: 108px;
+  }
+  .subscription {
+    flex-direction: row;
+  }
+  .meta-text {
+    text-align: left;
+  }
+  .meta-logo {
+    text-align: left;
+  }
+  .subscription-title {
+    text-align: left;
+  }
+}
+
+@media (min-width: 1158px) {
+  .meta {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+  .meta .container {
+    flex-wrap: nowrap;
+    gap: 0;
+  }
+  .meta-context {
+    max-width: 264px;
+  }
+  .meta-media {
+    margin: 0 0 32px 120px;
+  }
+  .meta .container {
+    padding: 0;
+  }
+  .meta-subscription {
+    margin-left: 83px;
+  }
 }

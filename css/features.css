@@ -1,9 +1,77 @@
 .zeta-list {
   display: flex;
+  flex-direction: column;
   padding: 0;
-  gap: 24px;
+  gap: 72px;
 }
 
+.zeta-item {
+  max-width: 288px;
+}
+
+.zeta-title {
+  color: #2e2f42;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+.zeta-text {
+  text-align: left;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.zeta-icon {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background-color: #f4f4fd;
+  width: 264px;
+  height: 112px;
+  border: 1px solid #8e8f99;
+  border-radius: 4px;
+  color: #2e2f42;
+}
+
+@media (min-width: 768px) {
+  .zeta-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 24px;
+    row-gap: 72px;
+  }
+  .zeta-item {
+    max-width: calc((100% - 24px) / 2);
+  }
+  .zeta-title {
+    text-align: left;
+  }
+}
+
+@media (min-width: 1158px) {
+  .zeta-list {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 24px;
+  }
+  .zeta-item {
+    max-width: 264px;
+  }
+  .zeta-icon {
+    display: flex;
+  }
+  .zeta-title {
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: 20px;
+  }
+}
+
+/* 
 .zeta-item {
   width: 264px;
 }
@@ -31,3 +99,4 @@
   border-radius: 4px;
   color: #2e2f42;
 }
+*/
