@@ -127,7 +127,7 @@
 }
 
 .subscription-input {
-  width: 264px;
+  max-width: 264px;
   background-color: #2e2f42;
   padding: 8px 16px;
   border: 1px solid #ffffff;
@@ -198,6 +198,9 @@
   .subscription-title {
     text-align: left;
   }
+  .subscription-button {
+    gap: 24px;
+  }
 }
 
 @media (min-width: 1158px) {
@@ -213,12 +216,15 @@
     max-width: 264px;
   }
   .meta-media {
-    margin: 0 0 32px 120px;
+    margin-left: 120px;
   }
   .meta .container {
     padding: 0;
   }
   .meta-subscription {
     margin-left: 83px;
+  }
+  .subscription-button {
+    gap: 16px;
   }
 }

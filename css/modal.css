@@ -23,13 +23,11 @@ input {
     visibility 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* 
 .modal-overlay.is-open {
   visibility: visible;
   opacity: 1;
   pointer-events: auto;
 }
-*/
 
 .modal {
   max-width: 288px;
